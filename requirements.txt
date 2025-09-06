@@ -1,0 +1,23 @@
+# Core LangChain
+langchain
+langchain-community
+langchain-core
+langchain-huggingface
+
+# Vector DB
+faiss-cpu
+
+# PDF handling
+pypdf
+
+# Hugging Face
+sentence-transformers
+huggingface_hub
+
+# UI
+streamlit
+
+# HuggingFace & Transformers
+transformers
+sentence-transformers
+huggingface_hub
